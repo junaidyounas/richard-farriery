@@ -86,12 +86,12 @@ export default function WhyRichard() {
         >
           <div className="overflow-hidden rounded-2xl">
             <PlaceholderImage
-              alt="Richard Phillips DWCF at work shoeing a horse"
+              alt="Horses receiving professional farriery care"
               src={IMAGES.farrier}
-              className="aspect-[4/3] w-full"
-              width={800}
-              height={600}
-              icon="farrier"
+              className="aspect-[4/3] w-full object-cover object-[center_35%]"
+              width={1200}
+              height={900}
+              icon="horse"
             />
           </div>
 
