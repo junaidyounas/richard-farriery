@@ -1,22 +1,23 @@
 export const BUSINESS = {
-  name: 'RJP Farriery Ltd',
-  owner: 'Richard Phillips DWCF',
-  qualification: 'DWCF',
+  name: 'Rowland Farriers Ltd',
+  owner: 'Pip Rowland',
+  ownerFirstName: 'Pip',
+  qualification: 'WCF Prize Winner',
   qualificationFull:
-    'Diploma of the Worshipful Company of Farriers — the highest UK farriery qualification',
-  location: 'Bromsgrove, West Midlands, UK',
-  phone: '+44 7957 269113',
-  phoneTel: 'tel:+447957269113',
-  whatsapp: 'https://wa.me/447957269113',
-  rating: 5.0,
+    'Winner of 2 national Worshipful Company of Farriers prizes',
+  qualificationShort: '2× National WCF Prize Winner',
+  location: 'Badsey Lane, Evesham WR11 7EL',
+  phone: '+44 7922 456442',
+  phoneTel: 'tel:+447922456442',
+  whatsapp: 'https://wa.me/447922456442',
   serviceAreas: [
-    'Bromsgrove',
-    'Birmingham',
+    'Evesham',
+    'Pershore',
+    'Broadway',
+    'Worcester',
     'Worcestershire',
-    'Warwickshire',
-    'Staffordshire',
   ],
-  workingHours: 'Monday – Saturday, 7am – 6pm',
+  workingHours: '6-day working week',
 } as const;
 
 export const SERVICE_TYPES = [

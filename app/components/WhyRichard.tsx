@@ -8,19 +8,19 @@ import { IMAGES } from '../lib/images';
 
 const usps = [
   {
-    title: 'Always Punctual',
+    title: '6-Day Working Week',
     description:
-      'Richard understands that your time matters. Appointments are kept to schedule, every visit.',
+      'Pip operates a 6-day working week, making it easier to fit farriery appointments around your yard schedule.',
   },
   {
-    title: 'DWCF Qualified',
+    title: '2× National WCF Prize Winner',
     description:
-      'The Diploma of the Worshipful Company of Farriers represents the pinnacle of UK farriery training and expertise.',
+      'Winner of 2 national Worshipful Company of Farriers prizes — recognised excellence at the highest level of the profession.',
   },
   {
-    title: 'Years of Experience',
+    title: 'Featured in Evesham Observer',
     description:
-      'Trusted by horse owners, yards and equestrian centres across the West Midlands for consistent, quality work.',
+      'Trusted by horse owners across Worcestershire, with a profile in the Evesham Observer celebrating award-winning farriery.',
   },
 ];
 
@@ -40,9 +40,9 @@ export default function WhyRichard() {
             Why Choose {BUSINESS.owner}?
           </h2>
           <p className="mt-4 font-body text-charcoal/70">
-            When you choose a DWCF qualified farrier, you&apos;re choosing the
-            gold standard of hoof care. Richard brings professionalism,
-            punctuality and exceptional skill to every yard visit.
+            When you choose an award-winning farrier, you&apos;re choosing
+            proven skill and dedication. Pip brings professionalism, national
+            recognition and exceptional hoof care to every yard visit.
           </p>
 
           <ul className="mt-8 space-y-6">
@@ -106,12 +106,12 @@ export default function WhyRichard() {
             </svg>
             <p className="font-display text-xl italic leading-relaxed text-charcoal">
               &ldquo;Your horse&apos;s hooves are the foundation of everything
-              they do. As a DWCF qualified farrier, I take that responsibility
-              seriously — delivering expert care with respect for both horse and
-              owner.&rdquo;
+              they do. As a 2× national WCF prize winner, I take that
+              responsibility seriously — delivering expert care with respect
+              for both horse and owner.&rdquo;
             </p>
             <footer className="mt-4 font-body text-sm font-semibold text-leather">
-              — Richard Phillips, DWCF
+              — {BUSINESS.owner}
             </footer>
           </blockquote>
         </motion.div>

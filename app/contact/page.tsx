@@ -4,9 +4,9 @@ import FAQ from '../components/FAQ';
 import { BUSINESS } from '../lib/constants';
 
 export const metadata: Metadata = {
-  title: 'Book a Visit | RJP Farriery Ltd',
+  title: `Book a Visit | ${BUSINESS.name}`,
   description:
-    'Book a farriery visit with Richard Phillips DWCF. Serving Bromsgrove, Birmingham, Worcestershire and surrounding West Midlands areas.',
+    `Book a farriery visit with ${BUSINESS.owner}. Serving Evesham, Pershore, Worcester and surrounding Worcestershire.`,
 };
 
 export default function ContactPage() {
@@ -18,8 +18,8 @@ export default function ContactPage() {
             Book a Visit or Get in Touch
           </h1>
           <p className="mt-4 font-body text-lg text-cream/80">
-            Fill in the form below or call Richard directly. DWCF qualified
-            farriery across the West Midlands.
+            Fill in the form below or call {BUSINESS.ownerFirstName} directly.
+            Award-winning farriery across Worcestershire.
           </p>
         </div>
       </section>
@@ -78,7 +78,7 @@ export default function ContactPage() {
             <div className="rounded-2xl bg-forest p-6 text-cream">
               <h2 className="font-display text-xl font-bold">Service Area</h2>
               <p className="mt-2 font-body text-sm text-cream/70">
-                Richard covers the following areas and surrounding counties:
+                {BUSINESS.ownerFirstName} covers the following areas and surrounding counties:
               </p>
               <ul className="mt-4 space-y-2">
                 {BUSINESS.serviceAreas.map((area) => (

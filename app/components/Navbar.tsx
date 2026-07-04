@@ -57,7 +57,7 @@ export default function Navbar() {
           href="/"
           className="font-display text-xl font-bold text-cream md:text-2xl"
         >
-          RJP Farriery
+          Rowland Farriers
         </Link>
 
         <ul className="hidden items-center gap-8 md:flex">

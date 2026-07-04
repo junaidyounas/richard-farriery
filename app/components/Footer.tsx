@@ -9,12 +9,12 @@ export default function Footer() {
       <div className="mx-auto max-w-6xl">
         <div className="grid gap-8 md:grid-cols-3">
           <div>
-            <h3 className="font-display text-xl font-bold">RJP Farriery Ltd</h3>
+            <h3 className="font-display text-xl font-bold">{BUSINESS.name}</h3>
             <p className="mt-2 font-body text-sm text-cream/70">
               {BUSINESS.owner}
             </p>
             <p className="mt-1 font-body text-sm text-gold">
-              DWCF Qualified Farrier
+              {BUSINESS.qualificationShort}
             </p>
           </div>
 
@@ -62,7 +62,7 @@ export default function Footer() {
 
         <div className="mt-10 border-t border-cream/10 pt-6 text-center">
           <p className="font-body text-xs text-cream/50">
-            &copy; {currentYear} RJP Farriery Ltd. All rights reserved.
+            &copy; {currentYear} {BUSINESS.name}. All rights reserved.
           </p>
         </div>
       </div>

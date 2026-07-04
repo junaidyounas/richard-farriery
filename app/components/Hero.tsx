@@ -15,7 +15,7 @@ export default function Hero() {
     <section className="relative flex min-h-screen items-center justify-center overflow-hidden">
       <div className="absolute inset-0">
         <PlaceholderImage
-          alt="Richard Phillips DWCF farrier at work with horses"
+          alt="Pip Rowland farrier at work with horses"
           src={IMAGES.hero}
           fill
           priority
@@ -31,7 +31,7 @@ export default function Hero() {
           {...motionSafe.fadeIn}
           transition={motionSafe.transition(0.2)}
         >
-          DWCF Qualified — The Gold Standard of UK Farriery
+          2× National WCF Prize Winner
         </motion.span>
 
         <motion.h1
@@ -39,7 +39,7 @@ export default function Hero() {
           {...motionSafe.fadeUp}
           transition={motionSafe.transition(0.6)}
         >
-          West Midlands&apos; Trusted DWCF Qualified Farrier
+          Worcestershire&apos;s Award-Winning Farrier
         </motion.h1>
 
         <motion.p
@@ -47,9 +47,9 @@ export default function Hero() {
           {...motionSafe.fadeUp}
           transition={motionSafe.transition(0.8)}
         >
-          Richard Phillips DWCF provides professional, punctual farriery across
-          Bromsgrove, Birmingham, Worcestershire and surrounding areas. Your
-          horse deserves the highest standard of hoof care.
+          Pip Rowland provides professional farriery across Evesham, Pershore,
+          Worcester and surrounding Worcestershire. Winner of 2 national WCF
+          prizes — your horse deserves expert hoof care.
         </motion.p>
 
         <motion.div

@@ -18,19 +18,20 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: 'RJP Farriery Ltd | DWCF Qualified Farrier in West Midlands',
+  title: 'Rowland Farriers Ltd | Farrier in Evesham, Worcestershire',
   description:
-    'Richard Phillips DWCF — professional, punctual farrier serving Bromsgrove, Birmingham, Worcestershire and surrounding areas. Call +44 7957 269113.',
+    'Pip Rowland — winner of 2 national WCF prizes. Professional farriery serving Evesham, Pershore, Worcester and Worcestershire. Call +44 7922 456442.',
   keywords: [
-    'farrier West Midlands',
-    'DWCF farrier',
-    'farrier Bromsgrove',
-    'horse shoeing Birmingham',
+    'farrier Evesham',
+    'farrier Worcestershire',
+    'farrier Pershore',
+    'horse shoeing Worcester',
+    'Rowland Farriers',
   ],
   openGraph: {
-    title: 'RJP Farriery Ltd | DWCF Qualified Farrier',
+    title: 'Rowland Farriers Ltd | Evesham Farrier',
     description:
-      'Professional farriery across West Midlands. DWCF qualified, 5-star rated.',
+      'Award-winning farriery across Worcestershire. 2× national WCF prize winner, featured in the Evesham Observer.',
     type: 'website',
   },
 };

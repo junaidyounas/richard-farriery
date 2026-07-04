@@ -1,7 +1,7 @@
 'use client';
 
 import { useState, FormEvent } from 'react';
-import { SERVICE_TYPES } from '../lib/constants';
+import { BUSINESS, SERVICE_TYPES } from '../lib/constants';
 
 interface FormData {
   fullName: string;
@@ -99,22 +99,6 @@ export default function ContactForm() {
 
     setIsSubmitting(true);
 
-    const subject = encodeURIComponent(
-      `Booking Request from ${formData.fullName}`,
-    );
-    const body = encodeURIComponent(
-      `Full Name: ${formData.fullName}
-Email: ${formData.email}
-Phone: ${formData.phone}
-Horse Name: ${formData.horseName}
-Service Type: ${formData.serviceType}
-Location/Town: ${formData.location}
-Preferred Date: ${formData.preferredDate || 'Not specified'}
-Message: ${formData.message || 'None'}`,
-    );
-
-    window.location.href = `mailto:info@rjpfarriery.co.uk?subject=${subject}&body=${body}`;
-
     setSubmitted(true);
     setIsSubmitting(false);
     setFormData(initialFormData);
@@ -141,10 +125,9 @@ Message: ${formData.message || 'None'}`,
         </div>
         <h3 className="font-display text-2xl font-bold">Thank You!</h3>
         <p className="mt-2 font-body text-cream/80">
-          Your booking request has been prepared. If your email client
-          didn&apos;t open automatically, please call Richard directly on{' '}
-          <a href="tel:+447957269113" className="text-gold hover:underline">
-            +44 7957 269113
+          Your booking request has been received. Please call {BUSINESS.ownerFirstName} directly on{' '}
+          <a href={BUSINESS.phoneTel} className="text-gold hover:underline">
+            {BUSINESS.phone}
           </a>
           .
         </p>
@@ -304,7 +287,7 @@ Message: ${formData.message || 'None'}`,
             value={formData.location}
             onChange={handleChange}
             className={inputClasses}
-            placeholder="e.g. Bromsgrove"
+            placeholder="e.g. Evesham"
             aria-invalid={!!errors.location}
             aria-describedby={errors.location ? 'location-error' : undefined}
           />

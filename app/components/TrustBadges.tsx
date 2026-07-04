@@ -5,9 +5,9 @@ import { useMotionSafe } from '../lib/motion';
 
 const badges = [
   {
-    title: 'DWCF Qualified',
+    title: '2× National WCF Prize Winner',
     description:
-      'Diploma of the Worshipful Company of Farriers — the highest UK farriery qualification and gold standard of the profession.',
+      'Winner of 2 national Worshipful Company of Farriers prizes — recognised excellence at the highest level of UK farriery.',
     icon: (
       <svg
         className="h-10 w-10 text-gold"
@@ -20,35 +20,36 @@ const badges = [
         <path
           strokeLinecap="round"
           strokeLinejoin="round"
-          d="M4.26 10.147a60.436 60.436 0 00-.491 6.347A48.627 48.627 0 0112 20.904a48.627 48.627 0 018.232-4.41 60.46 60.46 0 00-.491-6.347m-15.482 0a50.57 50.57 0 00-2.658-.813A59.905 59.905 0 0112 3.493a59.902 59.902 0 0110.399 5.84c-.896.248-1.783.52-2.658.814m-15.482 0A50.697 50.697 0 0112 13.489a50.702 50.702 0 017.74-3.342M6.75 15a.75.75 0 100-1.5.75.75 0 000 1.5zm0 0v-3.675A55.378 55.378 0 0112 8.443m-7.007 11.55A5.981 5.981 0 006.75 15.75v-1.5"
+          d="M16.5 18.75h-9m9 0a3 3 0 013 3h-15a3 3 0 013-3m9 0v-3.375c0-.621-.503-1.125-1.125-1.125h-.871M7.5 18.75v-3.375c0-.621.504-1.125 1.125-1.125h.872m5.007 0H9.497m5.007 0V7.875A2.625 2.625 0 0012 5.25c-1.036 0-1.875.84-1.875 1.875v8.25M15 12.75a3 3 0 11-6 0 3 3 0 016 0z"
         />
       </svg>
     ),
   },
   {
-    title: '5-Star Google Rated',
+    title: 'Featured in Evesham Observer',
     description:
-      'Consistently rated 5.0 stars by horse owners across the West Midlands for professionalism and quality of work.',
+      'Profiled in the Evesham Observer for award-winning farriery — a trusted name in the local equestrian community.',
     icon: (
-      <div className="flex gap-0.5" aria-label="5 out of 5 stars">
-        {Array.from({ length: 5 }).map((_, i) => (
-          <svg
-            key={i}
-            className="h-6 w-6 text-gold"
-            fill="currentColor"
-            viewBox="0 0 20 20"
-            aria-hidden="true"
-          >
-            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
-          </svg>
-        ))}
-      </div>
+      <svg
+        className="h-10 w-10 text-gold"
+        fill="none"
+        viewBox="0 0 24 24"
+        stroke="currentColor"
+        strokeWidth={1.5}
+        aria-hidden="true"
+      >
+        <path
+          strokeLinecap="round"
+          strokeLinejoin="round"
+          d="M12 7.5h1.5m-1.5 3h1.5m-7.5 3h7.5m-7.5 3h7.5m3-9h3.375c.621 0 1.125.504 1.125 1.125V18a2.25 2.25 0 01-2.25 2.25M16.5 7.5V18a2.25 2.25 0 002.25 2.25M16.5 7.5V4.875c0-.621-.504-1.125-1.125-1.125H4.125C3.504 3.75 3 4.254 3 4.875V18a2.25 2.25 0 002.25 2.25h13.5M6 7.5h3v3H6v-3z"
+        />
+      </svg>
     ),
   },
   {
-    title: 'Serving West Midlands',
+    title: 'Serving Worcestershire',
     description:
-      'Covering Bromsgrove, Birmingham, Worcestershire, Warwickshire and Staffordshire with reliable, punctual service.',
+      'Covering Evesham, Pershore, Broadway, Worcester and surrounding Worcestershire with a reliable 6-day working week.',
     icon: (
       <svg
         className="h-10 w-10 text-gold"
@@ -87,7 +88,7 @@ export default function TrustBadges() {
           transition={motionSafe.transition(0)}
         >
           <h2 className="font-display text-3xl font-bold text-charcoal md:text-4xl">
-            Why Horse Owners Trust Richard
+            Why Horse Owners Trust Pip
           </h2>
         </motion.div>
 

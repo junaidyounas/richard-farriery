@@ -113,7 +113,7 @@ export default function Services() {
           </h2>
           <p className="mx-auto mt-4 max-w-2xl font-body text-charcoal/70">
             Comprehensive hoof care delivered with the expertise and precision
-            that only a DWCF qualified farrier can provide.
+            of a 2× national WCF prize-winning farrier.
           </p>
         </motion.div>
 

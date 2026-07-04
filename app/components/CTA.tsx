@@ -18,11 +18,11 @@ export default function CTA() {
         transition={motionSafe.transition(0)}
       >
         <h2 className="font-display text-3xl font-bold text-cream md:text-4xl">
-          Ready to Book? Call Richard Today
+          Ready to Book? Call Pip Today
         </h2>
         <p className="mt-4 font-body text-lg text-cream/80">
-          DWCF qualified farriery across the West Midlands. Professional,
-          punctual and always happy to help.
+          Award-winning farriery across Worcestershire. 2× national WCF prize
+          winner — professional, reliable and always happy to help.
         </p>
 
         <div className="mt-8 flex flex-col items-center justify-center gap-4 sm:flex-row">

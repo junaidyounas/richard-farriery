@@ -7,33 +7,29 @@ import { BUSINESS } from '../lib/constants';
 
 const faqs = [
   {
-    question: 'What does DWCF mean?',
+    question: 'What are the WCF national prizes?',
     answer:
-      'DWCF stands for Diploma of the Worshipful Company of Farriers. It is the highest qualification available to farriers in the United Kingdom and is widely regarded as the gold standard of the profession. To achieve DWCF status, a farrier must demonstrate exceptional practical skill, theoretical knowledge and professional competence through rigorous examination.',
+      'The Worshipful Company of Farriers (WCF) awards national prizes to farriers who demonstrate exceptional practical skill and professional excellence. Pip Rowland has won 2 of these prestigious national awards — a significant achievement recognised across the UK farriery profession.',
   },
   {
     question: 'How often does my horse need shoeing?',
-    answer:
-      'Most horses require shoeing or trimming every 4 to 6 weeks, depending on their workload, hoof growth rate and individual needs. Competition horses or those in heavy work may need more frequent attention. Richard will assess your horse and recommend an appropriate schedule during your first visit.',
+    answer: `Most horses require shoeing or trimming every 4 to 6 weeks, depending on their workload, hoof growth rate and individual needs. Competition horses or those in heavy work may need more frequent attention. ${BUSINESS.ownerFirstName} will assess your horse and recommend an appropriate schedule during your first visit.`,
   },
   {
     question: 'Do you cover emergency callouts?',
-    answer:
-      'Yes. Richard provides emergency callout services for urgent situations such as lost shoes, acute lameness or hoof injuries. Call +44 7957 269113 as early as possible and every effort will be made to attend promptly.',
+    answer: `Yes. ${BUSINESS.ownerFirstName} provides emergency callout services for urgent situations such as lost shoes, acute lameness or hoof injuries. Call ${BUSINESS.phone} as early as possible and every effort will be made to attend promptly.`,
   },
   {
     question: 'What areas do you serve?',
-    answer: `Richard covers ${BUSINESS.serviceAreas.join(', ')} and surrounding areas across the West Midlands. If you're unsure whether your yard falls within the service area, please get in touch and Richard will be happy to confirm.`,
+    answer: `${BUSINESS.ownerFirstName} covers ${BUSINESS.serviceAreas.join(', ')} and surrounding areas across Worcestershire. If you're unsure whether your yard falls within the service area, please get in touch and ${BUSINESS.ownerFirstName} will be happy to confirm.`,
   },
   {
     question: 'How do I book an appointment?',
-    answer:
-      'You can book by calling +44 7957 269113, messaging via WhatsApp, or completing the booking form on this page. Richard will confirm your appointment and provide any preparation guidance for your visit.',
+    answer: `You can book by calling ${BUSINESS.phone}, messaging via WhatsApp, or completing the booking form on this page. ${BUSINESS.ownerFirstName} will confirm your appointment and provide any preparation guidance for your visit.`,
   },
   {
     question: 'What breeds and disciplines do you work with?',
-    answer:
-      'Richard works with horses of all breeds and across all disciplines — from leisure ponies and riding club horses to competition animals in dressage, show jumping, eventing, hunting and driving. Each horse receives individualised care tailored to their conformation, workload and specific requirements.',
+    answer: `${BUSINESS.ownerFirstName} works with horses of all breeds and across all disciplines — from leisure ponies and riding club horses to competition animals in dressage, show jumping, eventing, hunting and driving. Each horse receives individualised care tailored to their conformation, workload and specific requirements.`,
   },
 ];
 

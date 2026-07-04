@@ -1,6 +1,6 @@
-# RJP Farriery Ltd
+# Rowland Farriers Ltd
 
-Professional website for **RJP Farriery Ltd** — Richard Phillips DWCF, a Diploma of the Worshipful Company of Farriers qualified farrier serving the West Midlands.
+Professional website for **Rowland Farriers Ltd** — Pip Rowland, winner of 2 national Worshipful Company of Farriers prizes, serving Evesham and Worcestershire.
 
 ## Tech Stack
 
@@ -59,9 +59,9 @@ npm run format
     Navbar.tsx        → Sticky nav with mobile hamburger menu
     Hero.tsx          → Full-screen hero section
     Services.tsx      → Services grid
-    TrustBadges.tsx   → DWCF badge, 5-star rating, coverage area
+    TrustBadges.tsx   → WCF prizes, press feature, coverage area
     WhyRichard.tsx    → USP section
-    Testimonials.tsx  → Google review highlight
+    Testimonials.tsx  → Awards & press highlight
     CTA.tsx           → Call-to-action banner
     Footer.tsx        → Phone, location, copyright
     ContactForm.tsx   → Booking form with validation
@@ -91,4 +91,4 @@ The booking form validates input client-side and submits via `mailto:` link. To 
 
 ## Licence
 
-Private — © RJP Farriery Ltd
+Private — © Rowland Farriers Ltd
